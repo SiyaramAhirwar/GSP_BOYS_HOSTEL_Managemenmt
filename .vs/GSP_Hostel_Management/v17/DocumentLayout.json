@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My Project 2026\\GSP_Hostel_Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|d:\\my project 2026\\gsp_hostel_management\\student_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:student_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\setting1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:setting1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\setting1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:setting1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\students.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:students.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:students.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:complaints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|D:\\My Project 2026\\GSP_Hostel_Management\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F19F2E8C-387E-4AB7-9B8C-16A9F6D2ABAA}|GSP_Hostel_Management.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-23T10:58:16.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Setting1.Designer.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Setting1.Designer.cs",
+              "RelativeDocumentMoniker": "Setting1.Designer.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Setting1.Designer.cs",
+              "RelativeToolTip": "Setting1.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:01:15.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Dashboard.Designer.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.Designer.cs",
+              "RelativeToolTip": "Dashboard.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAmwCcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:19:00.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Reports.cs",
+              "RelativeDocumentMoniker": "Reports.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Reports.cs [Design]",
+              "RelativeToolTip": "Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T11:30:18.064Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAFEBAAAAAAAAAAA0wGsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:58:45.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Reports.cs",
+              "RelativeDocumentMoniker": "Reports.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Reports.cs",
+              "RelativeToolTip": "Reports.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA6wAQEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T11:03:48.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Setting1.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Setting1.cs",
+              "RelativeDocumentMoniker": "Setting1.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Setting1.cs",
+              "RelativeToolTip": "Setting1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:47:39.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoomForm.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\RoomForm.cs",
+              "RelativeDocumentMoniker": "RoomForm.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\RoomForm.cs",
+              "RelativeToolTip": "RoomForm.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAA4wNEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:42:08.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.cs",
+              "RelativeToolTip": "Dashboard.cs",
+              "ViewState": "AgIAACUBAAAAAAAAAAAwwDcBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:21:35.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T10:21:33.613Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student_Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Student_Dashboard.cs",
+              "RelativeDocumentMoniker": "Student_Dashboard.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Student_Dashboard.cs [Design]",
+              "RelativeToolTip": "Student_Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T07:25:14.972Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Students.Designer.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.Designer.cs",
+              "RelativeDocumentMoniker": "Students.Designer.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.Designer.cs",
+              "RelativeToolTip": "Students.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAtwCwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T11:04:22.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Students.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.cs",
+              "RelativeDocumentMoniker": "Students.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.cs",
+              "RelativeToolTip": "Students.cs",
+              "ViewState": "AgIAAF0EAAAAAAAAAAAwwHsEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:57:51.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Students.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.cs",
+              "RelativeDocumentMoniker": "Students.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Students.cs [Design]",
+              "RelativeToolTip": "Students.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:57:32.492Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Complaints.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Complaints.cs",
+              "RelativeDocumentMoniker": "Complaints.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Complaints.cs",
+              "RelativeToolTip": "Complaints.cs",
+              "ViewState": "AgIAALgEAAAAAAAAAAAwwM4EAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:44:55.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Complaints.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Complaints.cs",
+              "RelativeDocumentMoniker": "Complaints.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Complaints.cs [Design]",
+              "RelativeToolTip": "Complaints.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T10:44:54.105Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:57:49.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\My Project 2026\\GSP_Hostel_Management\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\My Project 2026\\GSP_Hostel_Management\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T10:57:58.872Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
